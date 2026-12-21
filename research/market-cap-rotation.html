@@ -1,15 +1,15 @@
 <!doctype html><html lang='en' data-theme="light"><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Market-Cap Rotation Strategy — Report</title><style>
-:root{--navy:#1F3864;--blue:#2E75B6;--light:#D9E2F3;--grey:#F5F6F8;--green:#E2EFDA;--red:#FBE4E4;--ink:#1a1a1a;--mut:#666;}
+:root{--navy:#1F3864;--brand:#2E75B6;--light:#D9E2F3;--grey:#F5F6F8;--green:#E2EFDA;--red:#FBE4E4;--ink:#1a1a1a;--mut:#666;}
 *{box-sizing:border-box;}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:var(--ink);line-height:1.55;margin:0;background:#eceff3;}
 .wrap{max-width:960px;margin:0 auto;background:#fff;padding:0 0 60px;box-shadow:0 0 24px rgba(0,0,0,.08);}
-header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:44px 48px 34px;}
+header{background:linear-gradient(135deg,var(--navy),var(--brand));color:#fff;padding:44px 48px 34px;}
 header h1{margin:0 0 6px;font-size:30px;}
 header .sub{font-size:17px;opacity:.92;margin-bottom:14px;}
 header .meta{font-size:13px;opacity:.85;border-top:1px solid rgba(255,255,255,.3);padding-top:12px;}
 .body{padding:12px 48px;}
-h2{color:var(--navy);border-bottom:2px solid var(--blue);padding-bottom:6px;margin-top:38px;font-size:22px;}
-h3{color:var(--blue);margin-top:26px;font-size:17px;}
+h2{color:var(--navy);border-bottom:2px solid var(--brand);padding-bottom:6px;margin-top:38px;font-size:22px;}
+h3{color:var(--brand);margin-top:26px;font-size:17px;}
 p{margin:10px 0;}
 table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;}
 th,td{border:1px solid #cfd6e0;padding:7px 10px;text-align:center;}
@@ -19,7 +19,7 @@ tbody tr:nth-child(even){background:var(--grey);}
 tr.star td{background:var(--green)!important;font-weight:600;}
 tr.bench td{font-weight:600;}
 .win{background:var(--green);} .loss{background:var(--red);}
-.callout{border-left:5px solid var(--blue);background:#f0f5fb;padding:12px 16px;margin:14px 0;border-radius:0 6px 6px 0;}
+.callout{border-left:5px solid var(--brand);background:#f0f5fb;padding:12px 16px;margin:14px 0;border-radius:0 6px 6px 0;}
 .flag{border-left:5px solid #c0392b;background:#fdeeec;padding:12px 16px;margin:12px 0;border-radius:0 6px 6px 0;}
 .risk{border-left:5px solid #d68910;background:#fef6e9;padding:12px 16px;margin:12px 0;border-radius:0 6px 6px 0;}
 figure{margin:20px 0;text-align:center;}
@@ -30,7 +30,7 @@ figcaption{font-size:12.5px;color:var(--mut);margin-top:6px;font-style:italic;}
 .big{font-size:15px;}
 ul,ol{margin:8px 0 14px;padding-left:22px;} li{margin:5px 0;}
 .toc{background:var(--grey);border:1px solid #dde3ea;border-radius:8px;padding:14px 20px;margin:18px 0;font-size:14px;}
-.toc a{color:var(--blue);text-decoration:none;} .toc a:hover{text-decoration:underline;}
+.toc a{color:var(--brand);text-decoration:none;} .toc a:hover{text-decoration:underline;}
 .def{border:1px solid #dde3ea;border-radius:8px;padding:0;margin:14px 0;overflow:hidden;}
 .def .hd{background:var(--navy);color:#fff;padding:8px 14px;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
 .def .hd .cn{font-family:'SF Mono',Menlo,monospace;font-size:12px;background:rgba(255,255,255,.18);padding:2px 8px;border-radius:6px;font-weight:500;white-space:nowrap;}
@@ -39,13 +39,13 @@ ul,ol{margin:8px 0 14px;padding-left:22px;} li{margin:5px 0;}
 .def .bd .lbl{font-weight:600;color:var(--navy);}
 .disc{font-size:12px;color:var(--mut);border-top:1px solid #ddd;margin-top:36px;padding-top:14px;font-style:italic;}
 </style><style id="site-palette">
-:root:root:root, :root:root:root[data-theme]{ --navy:#001a8c; --blue:#0a33ff; --light:#e9edff; --grey:#f5f7fb; --ink:#15171c; --mut:#737986; }
+:root:root:root, :root:root:root[data-theme]{ --navy:#001a8c; --brand:#ff8a1f; --light:#e9edff; --grey:#f5f7fb; --ink:#15171c; --mut:#737986; }
 body{background:#fff !important}
 
 .site-back{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;max-width:68rem;margin:0 auto;
   padding:14px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;color:#737986;
   border-bottom:1px solid #dde2ea;background:#fff}
-.site-back a{color:#0a33ff;text-decoration:none;border-bottom:2px solid #0a33ff}
+.site-back a{color:#ff8a1f;text-decoration:none;border-bottom:2px solid #ff8a1f}
 @media print{.site-back{display:none}}
 </style>
 <meta name="robots" content="noindex">
